@@ -784,8 +784,8 @@ mapは`Result<T, E>` から `Result<U, E>`への写像である.
   }
 
   template <class T>
-  auto parse = [](str s) -> rust_std::Result<T, std::string> {
-    using namespace rust_std;
+  auto parse = [](str s) -> mitama::Result<T, std::string> {
+    using namespace mitama;
     try {
       if constexpr (std::is_same_v<T, int>)
         return Ok{std::stoi(s)};
